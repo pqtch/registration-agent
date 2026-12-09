@@ -4,6 +4,12 @@
 
 A Chrome extension (Manifest V3) that embeds a Claude-powered advisor as a side panel, reading the live DegreeWorks audit via the vendor JSON API and querying Banner SSB for current section data. Submitted to the **Fordham AI Solutions Challenge 2026** by Team Gradient.
 
+## Demo
+
+[![RamPlan demo: onboarding, memory, catalog search, what-if audits and the Plan tab](media/ramplan-demo.png)](media/ramplan-demo.mp4)
+
+An 80-second walkthrough ([`media/ramplan-demo.mp4`](media/ramplan-demo.mp4)), rendered frame by frame from the dev harness below, so every student, course and answer in it is mock data ("Ava" is fictional). The last scene, where Fordhawke carries a clashing class off the schedule, is a joke, not a feature.
+
 ---
 
 ## Quick start
